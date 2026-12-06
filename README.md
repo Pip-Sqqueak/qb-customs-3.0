@@ -7,47 +7,53 @@ This was made mostly because I could not find a working version for QBCore, so I
 
 Features
 
-Benny's vehicle customization.
-Vehicle repairs and upgrade payments.
-Society payments through qb-banking.
-Configurable prices and locations.
-Full 62-color Chameleon paint range (IDs 161–222).
-Included Chameleon paint metadata and stream assets.
+*Benny's vehicle customization.
+
+*Vehicle repairs and upgrade payments.
+
+*Society payments through qb-banking.
+
+*Configurable prices and locations.
+
+*Full 62-color Chameleon paint range (IDs 161–222).
+
+*Included Chameleon paint metadata and stream assets.
 
 ------------------
 Requirements
 
 Make sure these resources are installed:
 
-QBCore
+*QBCore
 
-qb-banking
+*qb-banking
 
-PolyZone
+*PolyZone
 
-oxmysql
+*oxmysql
 
 Your mechanic society account must also be configured in your banking setup.
 
 -----------------
 Installation
 
-Download the repository.
+*Download the repository.
 
-Place the qb-customs folder in your server's resources directory.
+*Place the qb-customs folder in your server's resources directory.
 
-Add this to your server.cfg:
+*Add this to your server.cfg:
     ensure qb-customs
     
-Make sure the required resources start before qb-customs.
-Restart your server.
+*Make sure the required resources start before qb-customs.
+
+*Restart your server.
 
 -------------------
 Configuration
 
-config.lua — Customize prices, upgrades, repairs, and paint options.
+*config.lua — Customize prices, upgrades, repairs, and paint options.
 
-shared/locations.lua — Configure Benny's locations.
+*shared/locations.lua — Configure Benny's locations.
 
 Take a look through these files before opening the shop to players.
 
