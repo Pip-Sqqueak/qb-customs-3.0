@@ -1,7 +1,9 @@
 # qb-customs
 Vehicle Customization For QB-Core
 
-This is my most recent updated version of qb-customs. This was made mostly because I could not find a working version for QBCore, so I scrapped this together. hope this helps.
+This is my most recent updated version of qb-customs.
+
+This was made mostly because I could not find a working version for QBCore, so I scrapped this together. hope this helps.
 
 Features
 
