@@ -1,12 +1,71 @@
 # qb-customs
 Vehicle Customization For QB-Core
 
-Make sure to read the locations.lua settings VERY carefully. It has all the information needed to properly setup all your locations. Chances are if something is not working, your configuration for that location is wrong. Doublecheck before opening an issue.
+This is my most recent updated version of qb-customs. This was made mostly because I could not find a working version for QBCore, so I scrapped this together. hope this helps.
 
-If you are still have having issues, enable the Config.Debug option at the top of config.lua. If you do open an issue, make sure to include all the debug information printed in the f8 menu, along with your Location configuration settings.
+Features
 
-This is still being updated. 12/05/2026
-I am not the original writer, credit goes to RayaanUddin & Unknown. I'm just maintaining it.
+Benny's vehicle customization.
+Vehicle repairs and upgrade payments.
+Society payments through qb-banking.
+Configurable prices and locations.
+Full 62-color Chameleon paint range (IDs 161–222).
+Included Chameleon paint metadata and stream assets.
+
+------------------
+Requirements
+
+Make sure these resources are installed:
+
+QBCore
+
+qb-banking
+
+PolyZone
+
+oxmysql
+
+Your mechanic society account must also be configured in your banking setup.
+
+-----------------
+Installation
+
+Download the repository.
+
+Place the qb-customs folder in your server's resources directory.
+
+Add this to your server.cfg:
+    ensure qb-customs
+    
+Make sure the required resources start before qb-customs.
+Restart your server.
+
+-------------------
+Configuration
+
+config.lua — Customize prices, upgrades, repairs, and paint options.
+
+shared/locations.lua — Configure Benny's locations.
+
+Take a look through these files before opening the shop to players.
+
+-------------------
+Troubleshooting
+
+If something isn't working, check your server console and F8 client console for errors. Double-check your dependencies and configuration before changing multiple files at once.
+
+------------------
+Credits
+
+This is a modified version of existing work, not an entirely original resource.
+
+Original credits:
+
+RayaanUddin
+
+Original contributors
+
+Additional fixes and updates were made during my work getting the resource running on my server. If I've missed anyone, please let me know!
 
 # License
 
